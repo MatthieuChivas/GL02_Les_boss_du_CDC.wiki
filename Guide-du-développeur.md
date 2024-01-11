@@ -77,7 +77,7 @@ Ce fichier est-il utilisé?
 Ce fichier contient la fonctionnalité qui permet de parser les fichiers .gift pour les intégrer dans le logiciel.
 
 ### Le fichier qcm.js
-Ce fichier ...
+Ce fichier contient la fonctionnalité qui permet d'exporter les fichiers en format .gift.
 
 ### Le fichier questions.js
 Ce fichier contient les fonctionnalités qui permettent de gérer les questions (import, affichage, sélection, déselection, statistiques, profil type).
