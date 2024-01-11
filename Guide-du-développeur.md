@@ -59,7 +59,7 @@ Ce fichier contient la fonctionnalité qui permet de se connecter ou d'inscrire 
 Ce fichier contient la fonctionnalité qui permet d'afficher à l'utilisateur le profil moyen des examens.
 
 ### Le fichier dossier.js
-A demander à l'équipe
+Ce fichier contient la fonctionnalité qui permet d'importer toutes les questions du fichier à comparer. 
 
 ### Le fichier infoToVcard
 Ce fichier contient la fonctionnalité qui permet de demander des informations à l'utilisateur et de créer un fichier Vcard à partir de ces infos.
