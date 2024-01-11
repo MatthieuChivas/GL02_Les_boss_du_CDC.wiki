@@ -67,9 +67,6 @@ Ce fichier contient la fonctionnalité qui permet de demander des informations �
 ### Le fichier interractionUtilisateur.js
 Ce fichier contient la fonctionnalité qui permet de demander de poser des questions à l'utilisateur de façon asynchrone, de sorte à attendre la réponse de l'utilisateur avant de continuer. 
 
-### Le fichier main-test.js
-Ce fichier ne sert surement à rien
-
 ### Le fichier main.js
 Ce fichier contient la fonctionnalité qui permet de lancer le programme et de guider l'utilisateur vers les différentes fonctionnalités au fil de son utilisation du logiciel.
 
