@@ -31,7 +31,6 @@ Notre objectif est de vous outiller pour que vous puissiez non seulement gérer 
   - infoToVcard.js
   - interactionUtilisateur.js
   - main.js
-  - Menu principal.js
   - parser.js
   - qcm.js
   - questions.js
