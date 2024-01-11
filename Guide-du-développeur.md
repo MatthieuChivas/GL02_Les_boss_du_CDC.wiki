@@ -70,9 +70,6 @@ Ce fichier contient la fonctionnalité qui permet de demander de poser des quest
 ### Le fichier main.js
 Ce fichier contient la fonctionnalité qui permet de lancer le programme et de guider l'utilisateur vers les différentes fonctionnalités au fil de son utilisation du logiciel.
 
-### Menu principal.js
-Ce fichier est-il utilisé?
-
 ### Le fichier parser.js
 Ce fichier contient la fonctionnalité qui permet de parser les fichiers .gift pour les intégrer dans le logiciel.
 
