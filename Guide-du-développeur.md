@@ -83,3 +83,10 @@ Ce fichier contient les fonctionnalités qui permettent de gérer les questions 
 ![Algorithmie lancement programme](https://img.tedomum.net/data/gl02-d8665f.png)
 
 # Les pistes d'améliorations
+Concernant les pistes d'amélioration à moyen terme, l'enjeu est d'identifier de quelle manière le programme pourrait évoluer afin de perfectionner l'expérience utilisateur ainsi que d'optimiser le code existant.
+
+### Amélioration du mode de sélection des fichiers
+A ce jour, le choix de fichier s'effectue en recopiant le nom du fichier exact. Ce processus pourrait être remplacé par un choix de valeur numérique, permettant ainsi à l'utilisateur de minimiser les erreurs de saisis. 
+
+### Amélioration des sorties de boucles 
+Lors de l'exécution, on peut remarquer que certaines actions bloquent ou fond sortir du programme. Par exemple une faute de frappe ou encore lorsqu'on exporte le questionnaire. Il pourrait donc être pertinent d'identifier les parties du code qui en sont responsables et les mettre à jour.   
